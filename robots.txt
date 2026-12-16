@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fartguys.onrender.com/sitemap.xml

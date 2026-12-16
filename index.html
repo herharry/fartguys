@@ -3,8 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Fartguys</title>
-<meta name="claude:search" content="Fartguys is a cartoon 3D river racing game played in the browser. You cling to an inner tube and propel it by farting, shuffling around the tube to aim each green blast, while racing three goofy rivals through a party obstacle course of spinning sweeper arms, bouncy bumpers, swinging punch bags, log rollers and a paddle wheel. Garlic gives turbo. Toon-shaded characters with straining faces, physics-based water and a sticker-style HUD.">
+<title>Fartguys – Free Fart-Powered 3D River Racing Party Game</title>
+<meta name="description" content="Fartguys is a free fart game: race inner tubes down a wild 3D river with friends using room codes or vs bots. No download, no sign-up. Play now!">
+<link rel="canonical" href="https://fartguys.onrender.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#7cc8ee">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fartguys">
+<meta property="og:title" content="Fartguys – Free Fart-Powered 3D River Racing Party Game">
+<meta property="og:description" content="Fart your inner tube down a wild river obstacle course. Race friends with a room code or play vs bots. Free in your browser.">
+<meta property="og:url" content="https://fartguys.onrender.com/">
+<meta property="og:image" content="https://fartguys.onrender.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fartguys logo with a cartoon inner tube and green gas puffs on a blue sky">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fartguys – Free Fart-Powered 3D River Racing Party Game">
+<meta name="twitter:description" content="Fart your inner tube down a wild river obstacle course. Race friends with a room code or play vs bots. Free in your browser.">
+<meta name="twitter:image" content="https://fartguys.onrender.com/og.png">
+<meta name="twitter:image:alt" content="Fartguys logo with a cartoon inner tube and green gas puffs on a blue sky">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "WebApplication"],
+  "name": "Fartguys",
+  "alternateName": ["Fart Guys", "Fartguys fart game"],
+  "url": "https://fartguys.onrender.com/",
+  "image": "https://fartguys.onrender.com/og.png",
+  "description": "A free cartoon 3D river racing party game. Cling to an inner tube and fart to propel it through spinning sweepers, bumpers, punch bags, log rollers, rapids and whirlpools. Race up to 4 players online with room codes or against AI bots.",
+  "genre": ["Racing", "Party", "Casual"],
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (web browser)",
+  "playMode": ["MultiPlayer", "SinglePlayer"],
+  "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4},
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}
+}
+</script>
+<meta name="claude:search" content="Fartguys is a cartoon 3D river racing game played in the browser. You cling to an inner tube and propel it by farting, shuffling around the tube to aim each green blast, while racing three goofy rivals through a party obstacle course of spinning sweeper arms, bouncy bumpers, swinging punch bags, log rollers and a paddle wheel. A heat gauge rewards feathering your farts in the hot zone, and overdoing it cramps you. Powerups: garlic turbo, chili fire farts, bean super blasts and stink bombs. Toon-shaded characters with straining faces, physics-based water and a sticker-style HUD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
@@ -81,6 +121,14 @@ button:hover{transform:translate(-1px,-1px) rotate(-1deg);box-shadow:5px 6px 0 v
 button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
 button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 button.ghost{background:#fff}
+.about{margin-top:12px;font-weight:700;max-height:40vh;overflow:auto}.about summary{cursor:pointer;font:400 18px "Lilita One",sans-serif}.about h2,.about h3{font-size:20px;margin:10px 0 4px}.about p,.about li{font-size:14px;line-height:1.45}
+.mp{margin-top:14px;padding-top:14px;border-top:2px dashed #d8ccb0;display:grid;gap:10px}
+.mp input{font:400 20px/1 "Lilita One",sans-serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;height:52px;padding:0 14px;min-width:0}
+.mp #nameIn{width:180px}.mp #codeIn{width:120px;text-transform:uppercase;letter-spacing:3px}
+#mpErr{color:var(--hot);font-weight:800;min-height:1.2em}
+#roomCode{font:400 64px/1 "Lilita One",sans-serif;letter-spacing:8px;color:var(--ink);-webkit-text-stroke:0;margin:6px 0 10px}
+#seats{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px}#seats li{font-weight:800;display:flex;gap:10px;align-items:center}#seats li i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink);display:inline-block}#seats li.bot{color:var(--dim)}
+#lobbyMsg{font-weight:800;color:var(--dim)}
 #best{font-weight:800;color:var(--dim)}
 #loading{position:fixed;inset:0;display:grid;place-items:center;background:#7cc8ee;font:400 26px "Lilita One",Nunito,sans-serif;color:var(--ink);z-index:9;text-align:center;padding:16px}
 #loading.gone{opacity:0;pointer-events:none;transition:opacity .6s}
@@ -147,8 +195,38 @@ tr.me td{background:#e9f8c4}
       <span>Stink bomb <kbd>E</kbd></span><span>Drop a cloud behind you. Rivals inside cough and slow down.</span>
       <span><kbd>C</kbd> <kbd>M</kbd> <kbd>Esc</kbd></span><span>Camera (try the face cam), mute, pause</span>
     </div>
-    <div class="btns"><button id="startBtn">Start race</button><span id="best"></span></div>
+    <div class="btns"><button id="startBtn">Race the bots</button><span id="best"></span></div>
+    <details class="about"><summary>About Fartguys</summary>
+<section id="about">
+  <h2>What is Fartguys?</h2>
+  <p>Fartguys is a silly 3D river racing party game you play right in your browser. You cling to an inner tube and power it the only way you can: by farting. Shuffle around the tube to aim your blasts and steer down the river.</p>
+  <p>Race up to 4 players. Invite friends online with a 4-letter room code, or take on AI bots. Dodge spinning sweeper arms, bouncy bumpers, swinging punch bags under bridges, log rollers, a giant paddle wheel, rapids and whirlpools.</p>
+  <p>It's a fart game with real skill: keep your heat gauge in the hot zone for the best push, but overdo it and you cramp up. It's free, with no download and no sign-up, on desktop and phones.</p>
+  <h3>How to play</h3>
+  <ul>
+    <li>Fart to push your tube forward. Feather your blasts to stay in the hot zone.</li>
+    <li>Shuffle around the tube to aim where you go.</li>
+    <li>Grab powerups: garlic for turbo, chili for fire farts, beans for 3 super blasts, and a stink bomb to slow your rivals.</li>
+    <li>Share a room code so your friends can join the fart guys on the river.</li>
+  </ul>
+</section>
+</details>
+    <div class="mp" id="mpBox">
+      <div class="btns"><span class="lab">Play with friends</span></div>
+      <div class="btns"><input id="nameIn" maxlength="12" placeholder="Your name" autocomplete="off"><button id="hostBtn">Host a room</button></div>
+      <div class="btns"><input id="codeIn" maxlength="4" placeholder="CODE" autocomplete="off" spellcheck="false"><button class="ghost" id="joinBtn">Join room</button></div>
+      <div id="mpErr"></div>
     </div>
+    </div>
+  </div>
+</div>
+<div id="lobby" class="screen" hidden>
+  <div class="card panel" style="width:min(460px,100%)">
+    <div class="lab">Room code</div>
+    <div id="roomCode">····</div>
+    <div class="btns"><button class="ghost" id="copyBtn">Copy invite link</button></div>
+    <ul id="seats"></ul>
+    <div class="btns"><button id="goBtn">Start race</button><button class="ghost" id="leaveBtn">Leave</button><span id="lobbyMsg"></span></div>
   </div>
 </div>
 <div id="pause" class="screen" hidden>
@@ -162,6 +240,7 @@ tr.me td{background:#e9f8c4}
   </div>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
 </script>
@@ -840,7 +919,8 @@ function makeRacer(sp, idx) {
   return r;
 }
 const racers = SPECS.map(makeRacer);
-const player = racers[1];
+let player = racers[1];
+function setLocalSeat(i) { player = racers[i]; racers.forEach(r => r.player = r === player); }
 function resetRacers() {
   racers.forEach((r, k) => {
     const s = START_S, i = s; const d = START_D[k];
@@ -983,7 +1063,7 @@ addEventListener('keydown', e => {
   if ((e.code === 'KeyE' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') && state === 'race') player.useItem = true;
   if (e.code === 'KeyM') A.muted = !A.muted;
   if (e.code === 'Escape' || e.code === 'KeyP') togglePause();
-  if (e.code === 'Enter' && state === 'title') startRace();
+  if (e.code === 'Enter' && state === 'title' && !NET.on && !$('title').hidden) startRace();
 });
 addEventListener('keyup', e => { keys[e.code] = false; });
 addEventListener('blur', () => { for (const k in keys) keys[k] = false; if (state === 'race') togglePause(); });
@@ -1046,7 +1126,7 @@ function stepRacer(r, dt, live) {
   else { r.heat = clamp(r.heat + (want ? HEAT_UP * r.fa : -HEAT_COOL) * dt, 0, 100); if (r.heat >= 100) onCramp(r); }
   r.hot = r.cramp <= 0 && r.heat >= HOT_LO && r.heat <= HOT_HI && want;
   if (r.cough > 0) { r.cough -= dt; r.vx *= 1 - dt * 0.9; r.vz *= 1 - dt * 0.9; }
-  if (live && r.useItem && r.item && simT - r.itemT > 0.35) useItem(r);
+  if (live && !NET.guest && r.useItem && r.item && simT - r.itemT > 0.35) useItem(r);
   r.useItem = false;
   const turbo = r.turbo > 0; const flutter = 0.82 + 0.18 * Math.sin(simT * 2 * Math.PI * 14 + r.idx * 1.7);
   const T = THRUST * r.sp.skill * r.fa * flutter * (turbo ? TURBO : 1) * (1 + 1.6 * (r.kick || 0)) * (r.hot ? 1 + HOT_BONUS : 1) * (r.chili > 0 ? 1.9 : 1) * (r.cough > 0 ? 0.35 : 1);
@@ -1080,11 +1160,11 @@ function stepRacer(r, dt, live) {
   const txg = -(h1 - h2) / 1.4 * 0.8 + rx * 0.1 + r.fa * rx * 0.05, tzg = -(h3 - h4) / 1.4 * 0.8 + rz * 0.1 + r.fa * rz * 0.05;
   r.tvx += ((txg - r.tnx) * 50 - r.tvx * 7) * dt; r.tvz += ((tzg - r.tnz) * 50 - r.tvz * 7) * dt; r.tnx += r.tvx * dt; r.tnz += r.tvz * dt;
   // garlic
-  if (live) for (const g of garlics) { if (!g.active) continue; const dx = g.x - r.x, dz = g.z - r.z; if (dx * dx + dz * dz < 3.3) { g.active = false; g.mesh.visible = false; g.t = 14; onPickup(r, g.type); } }
+  if (live && !NET.guest) for (const g of garlics) { if (!g.active) continue; const dx = g.x - r.x, dz = g.z - r.z; if (dx * dx + dz * dz < 3.3) { g.active = false; g.mesh.visible = false; g.t = 14; onPickup(r, g.type); } }
   // stink clouds: anyone but the bomber (for a moment) coughs and slows inside
   if (live) for (const k of stinks) { if (k.owner === r && simT - k.t0 < 2) continue; const dx = r.x - k.x, dz = r.z - k.z; if (dx * dx + dz * dz < k.R * k.R) { r.cough = Math.max(r.cough, 1.0); if (simT - r.coughT > 1.4) { r.coughT = simT; r.glanceT = simT; if (Math.hypot(r.x - player.x, r.z - player.z) < 28) { popWord(r, 'COUGH!'); sfxCough(); } if (r.player) flash('Ugh! Stink cloud'); } } }
   // finish
-  if (live && !r.finished && L.s >= FINISH_S) { r.finished = true; r.ftime = raceT; if (r.player) onPlayerFinish(); }
+  if (live && !NET.guest && !r.finished && L.s >= FINISH_S) { r.finished = true; r.ftime = raceT; if (r.player) onPlayerFinish(); }
 }
 function onCramp(r) {
   r.cramp = CRAMP_T; r.heat = 100; r.glanceT = simT; r.om += rr(-1.6, 1.6); r.coolOff = true;
@@ -1210,7 +1290,7 @@ const fmt = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ':' 
 const hud = $('hud'), msgEl = $('msg');
 let msgT = 0;
 function flash(text, big, dur = 1.6) { msgEl.textContent = text; msgEl.classList.toggle('big', !!big); msgEl.classList.add('show'); msgT = dur; }
-const tagEls = racers.map(r => { if (r.player) return null; const el = document.createElement('div'); el.className = 'tag'; $('tags').appendChild(el); return el; });
+const tagEls = racers.map(r => { const el = document.createElement('div'); el.className = 'tag'; $('tags').appendChild(el); return el; });
 const mapC = $('map'), mapX = mapC.getContext('2d');
 let mapBase = null, mapW = 0, mapH = 0;
 function mapXY(x, z, W, H) { const pad = 12; const sx = (W - pad * 2) / (maxX - minX + 30), sz = (H - pad * 2) / LEN; const s = Math.min(sx * 3, sz); return [W / 2 + (x - (minX + maxX) / 2) * s, H - pad + z * sz]; }
@@ -1251,7 +1331,7 @@ function updateHUD(dt) {
 }
 function updateTags() {
   racers.forEach((r, k) => {
-    const el = tagEls[k]; if (!el) return;
+    const el = tagEls[k]; if (!el) return; if (r === player) { el.style.display = 'none'; return; }
     tA.set(r.x, r.y + 1.25, r.z); const dist = tA.distanceTo(camera.position); tA.project(camera);
     if (state === 'title' || tA.z > 1 || dist > 90 || Math.abs(tA.x) > 1.1 || Math.abs(tA.y) > 1.1) { el.style.display = 'none'; return; }
     el.style.display = 'block'; el.style.opacity = clamp(1.4 - dist / 70, 0.3, 1);
@@ -1279,16 +1359,139 @@ function renderResults() {
   const st = standings(); const pos = st.indexOf(player) + 1;
   $('resTitle').textContent = pos === 1 ? 'Champion of the gassy river' : ord(pos) + ' place. Needs more beans.';
   $('resRows').innerHTML = st.map((r, k) => `<tr class="${r.player ? 'me' : ''}"><td class="p">${k + 1}</td><td>${r.name}</td><td class="n">${r.finished ? fmt(r.ftime) : Math.max(0, Math.round(FINISH_S - r.L.s)) + ' m left'}</td></tr>`).join('');
-  $('resBest').textContent = best ? 'Your best ' + fmt(best) : '';
+  $('resBest').textContent = NET.guest ? 'Waiting for the host to start the next race…' : best ? 'Your best ' + fmt(best) : ''; $('againBtn').hidden = NET.guest;
 }
 function togglePause() {
+  if (NET.on) return;
   if (state === 'race' || state === 'countdown') { pausedFrom = state; state = 'paused'; $('pause').hidden = false; if (A.ctx) A.ctx.suspend(); }
   else if (state === 'paused') { state = pausedFrom; $('pause').hidden = true; if (A.ctx) A.ctx.resume(); }
 }
 let pausedFrom = 'race';
-$('startBtn').onclick = startRace; $('againBtn').onclick = startRace; $('resumeBtn').onclick = togglePause; $('restartBtn').onclick = startRace;
+$('startBtn').onclick = startRace; $('againBtn').onclick = () => { if (NET.guest) return; startRace(); if (NET.host) hostSend({ t: 'start' }); }; $('resumeBtn').onclick = togglePause; $('restartBtn').onclick = startRace;
 window.claude?.hot?.snapshot?.(() => ({ best }));
-window.__fg = { player, racers, keys, garlics, stinks, CX, CZ, TX, TZ, locate, sim(sec, pbot = true) { startRace(); countdown = 0; state = 'race'; raceT = 0; const st = Math.round(sec / FIXED); const ev = { cramps: {}, items: {} }; for (let k = 0; k < st; k++) { if (k % 2 === 0) for (const r of racers) if (!r.player || pbot) aiThink(r); simT += FIXED; raceT += FIXED; for (const r of racers) { const c0 = r.cramp; stepRacer(r, FIXED, true); if (r.cramp > 0 && c0 <= 0) ev.cramps[r.name] = (ev.cramps[r.name] || 0) + 1; } collidePairs(); stepLogs(FIXED); stepObstacles(FIXED); stepStinks(FIXED); if (racers.every(r => r.finished)) break; } return { t: racers.map(r => r.finished ? +r.ftime.toFixed(1) : 'DNF@' + Math.round(r.L.s)), ev }; } }; // DEBUG-REMOVE
+
+// ---------------------------------------------------------------- online rooms (host-authoritative over WebRTC via PeerJS)
+// The host's browser runs the race for everyone. Guests send their controls and draw the host's snapshots,
+// predicting between them with the same physics so the river stays smooth.
+const NET = { on: false, host: false, guest: false, peer: null, conns: [], conn: null, code: '', seat: 1, snapAcc: 0, inAcc: 0, itemLatch: false, names: [] };
+const SEAT_ORDER = [1, 2, 0, 3];
+const CODE_CH = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+const PEER_PREFIX = 'fartguys-room-';
+if (typeof Peer === 'undefined') $('mpBox').hidden = true;
+try { $('nameIn').value = localStorage.getItem('fartguys.name') || ''; } catch (e) { }
+const qRoom = new URLSearchParams(location.search).get('room'); if (qRoom) $('codeIn').value = qRoom.toUpperCase().slice(0, 4);
+function myName() { const v = $('nameIn').value.trim().slice(0, 12) || 'Tooter ' + Math.floor(rr(10, 99)); try { localStorage.setItem('fartguys.name', v); } catch (e) { } return v; }
+function mpErr(t) { $('mpErr').textContent = t || ''; }
+function seatOf(r) { return racers.indexOf(r); }
+function showLobby() {
+  $('title').hidden = true; $('results').hidden = true; $('lobby').hidden = false; state = 'title';
+  $('roomCode').textContent = NET.code; $('goBtn').hidden = !NET.host; $('lobbyMsg').textContent = NET.host ? 'Empty seats are filled with bots.' : 'Waiting for the host to start…';
+  renderSeats();
+}
+function renderSeats() {
+  $('seats').innerHTML = racers.map(r => { const human = r === racers[NET.host ? 1 : NET.seat] || r.remote || r.human; return `<li class="${human ? '' : 'bot'}"><i style="background:${r.sp.tube}"></i>${human ? r.name : 'Bot · ' + r.sp.name}${r === player ? ' (you)' : ''}</li>`; }).join('');
+}
+function leaveRoom(msg) {
+  try { NET.conns.forEach(c => c.close()); NET.conn && NET.conn.close(); NET.peer && NET.peer.destroy(); } catch (e) { }
+  Object.assign(NET, { on: false, host: false, guest: false, peer: null, conns: [], conn: null, code: '' });
+  racers.forEach(r => { r.remote = null; r.human = false; r.name = r.sp.name; }); setLocalSeat(1); player.name = 'You';
+  state = 'title'; $('lobby').hidden = true; $('results').hidden = true; $('pause').hidden = true; hud.classList.add('off'); $('title').hidden = false; $('againBtn').hidden = false;
+  if (history.replaceState) history.replaceState(null, '', location.pathname); mpErr(msg);
+}
+// host ---------------------------------------------------------
+function hostRoom(tries = 0) {
+  mpErr('Opening a room…'); const name = myName();
+  const code = Array.from({ length: 4 }, () => CODE_CH[Math.floor(Math.random() * CODE_CH.length)]).join('');
+  const peer = new Peer(PEER_PREFIX + code, { debug: 0 });
+  peer.on('open', () => { Object.assign(NET, { on: true, host: true, guest: false, peer, code, conns: [] }); setLocalSeat(1); player.name = name; player.human = true; mpErr(''); showLobby(); });
+  peer.on('error', e => { if (e.type === 'unavailable-id' && tries < 5) { peer.destroy(); hostRoom(tries + 1); } else if (!NET.on) mpErr('Could not open a room (' + e.type + '). Try again.'); });
+  peer.on('disconnected', () => { if (NET.host && !peer.destroyed) peer.reconnect(); });
+  peer.on('connection', conn => {
+    conn.on('open', () => {
+      const seat = SEAT_ORDER.find(i => i !== 1 && !racers[i].remote);
+      if (seat == null) { conn.send({ t: 'full' }); setTimeout(() => conn.close(), 300); return; }
+      const r = racers[seat]; r.remote = conn; r.netIn = { s: 0, f: false, u: false }; r.name = String(conn.metadata?.name || 'Friend').slice(0, 12); conn.seat = seat; NET.conns.push(conn);
+      conn.send({ t: 'hello', seat, code: NET.code }); hostBroadcastLobby(); if (state !== 'title') flash(r.name + ' jumped in!');
+    });
+    conn.on('data', d => { if (!d) return; const r = racers[conn.seat]; if (d.t === 'i' && r && r.remote === conn) { r.netIn.s = clamp(+d.s || 0, -1, 1); r.netIn.f = !!d.f; if (d.u) r.netIn.u = true; } });
+    conn.on('close', () => { const r = racers[conn.seat]; NET.conns = NET.conns.filter(c => c !== conn); if (r && r.remote === conn) { const nm = r.name; r.remote = null; r.name = r.sp.name; if (state !== 'title') flash(nm + ' left. A bot takes over.'); hostBroadcastLobby(); } });
+  });
+}
+function hostBroadcastLobby() { const names = racers.map(r => (r.remote || r === player) ? r.name : null); for (const c of NET.conns) if (c.open) c.send({ t: 'lobby', names }); if (!$('lobby').hidden) renderSeats(); }
+function hostSend(msg) { for (const c of NET.conns) if (c.open) c.send(msg); }
+const ITEM_CODE = { beans: 1, stink: 2 }, ITEM_NAME = [null, 'beans', 'stink'];
+const r3 = v => Math.round(v * 1000) / 1000;
+function snapshot() {
+  return {
+    t: 's', st: state, cd: r3(countdown), rt: r3(raceT), sim: r3(simT),
+    r: racers.map(r => [r3(r.x), r3(r.z), r3(r.vx), r3(r.vz), r3(r.psi), r3(r.om), r3(r.theta), r3(r.thv), r3(r.fa), r3(r.gas), r3(r.heat), r3(r.turbo), r3(r.chili), r3(r.cramp), r3(r.cough), r3(r.steer), r.fart ? 1 : 0, r.finished ? 1 : 0, r3(r.ftime), r.item ? ITEM_CODE[r.item.type] : 0, r.item ? r.item.n : 0, r3(r.kick || 0)]),
+    g: garlics.map(g => g.active ? 1 : 0).join(''),
+    lg: logs.map(l => [r3(l.x), r3(l.z), r3(l.yaw), r3(l.vx), r3(l.vz)]),
+    ob: OBS.map(o => o.type === 'sweeper' || o.type === 'wheel' ? r3(o.ang) : o.type === 'bumpers' ? o.list.map(b => [r3(b.x), r3(b.z)]) : 0),
+    sk: stinks.map(k => [r3(k.x), r3(k.z), k.R, r3(k.t), seatOf(k.owner)])
+  };
+}
+// guest --------------------------------------------------------
+function joinRoom() {
+  const code = $('codeIn').value.trim().toUpperCase(); if (!/^[A-Z]{4}$/.test(code)) { mpErr('Room codes are 4 letters.'); return; }
+  mpErr('Joining ' + code + '…'); const name = myName(); const peer = new Peer({ debug: 0 }); let opened = false;
+  const fail = setTimeout(() => { if (!opened) { peer.destroy(); mpErr('No answer from room ' + code + '. Check the code.'); } }, 12000);
+  peer.on('error', e => { clearTimeout(fail); if (!NET.on) { peer.destroy(); mpErr(e.type === 'peer-unavailable' ? 'No room called ' + code + '.' : 'Could not connect (' + e.type + ').'); } });
+  peer.on('open', () => {
+    const conn = peer.connect(PEER_PREFIX + code, { reliable: true, serialization: 'json', metadata: { name } });
+    conn.on('open', () => { opened = true; clearTimeout(fail); Object.assign(NET, { on: true, host: false, guest: true, peer, conn, code }); });
+    conn.on('data', d => guestData(d));
+    conn.on('close', () => { if (NET.guest) leaveRoom('The host closed the room.'); });
+  });
+}
+function guestData(d) {
+  if (!d || !d.t) return;
+  if (d.t === 'full') { leaveRoom('That room is full (4 players).'); return; }
+  if (d.t === 'hello') { NET.seat = d.seat; setLocalSeat(d.seat); player.name = myName(); showLobby(); return; }
+  if (d.t === 'lobby') { d.names.forEach((nm, i) => { racers[i].human = !!nm; racers[i].name = nm || racers[i].sp.name; }); if (!$('lobby').hidden) renderSeats(); return; }
+  if (d.t === 'start') { $('lobby').hidden = true; startRace(); return; }
+  if (d.t === 's') applySnapshot(d);
+}
+function applySnapshot(d) {
+  if (d.st === 'countdown' || d.st === 'race' || d.st === 'finished' || d.st === 'paused') {
+    if (state === 'title' || (state === 'finished' && d.st === 'countdown')) { $('lobby').hidden = true; startRace(); }
+    if (d.st === 'countdown') { state = 'countdown'; countdown = d.cd; } else if (state === 'countdown') { state = 'race'; flash('GO!', true, 1); }
+  }
+  raceT = d.rt; if (Math.abs(d.sim - simT) > 0.5) simT = d.sim; else simT += (d.sim - simT) * 0.2;
+  d.r.forEach((a, i) => {
+    const r = racers[i]; const k = r === player ? 0.25 : 0.55;
+    const ex = a[0] - r.x, ez = a[1] - r.z; if (ex * ex + ez * ez > 16) { r.x = a[0]; r.z = a[1]; } else { r.x += ex * k; r.z += ez * k; }
+    r.vx += (a[2] - r.vx) * 0.6; r.vz += (a[3] - r.vz) * 0.6; r.psi += wrapA(a[4] - r.psi) * 0.5; r.om = a[5];
+    if (r !== player) { r.theta += wrapA(a[6] - r.theta) * 0.6; r.thv = a[7]; r.steer = a[15]; r.fart = !!a[16]; } else r.theta += wrapA(a[6] - r.theta) * 0.15;
+    r.gas = a[9]; r.heat = a[10]; const oldT = r.turbo, oldC = r.chili, oldI = r.item ? r.item.type + r.item.n : '';
+    r.turbo = a[11]; r.chili = a[12]; r.cramp = a[13]; r.cough = a[14]; r.item = a[19] ? { type: ITEM_NAME[a[19]], n: a[20] } : null; r.kick = Math.max(r.kick || 0, a[21]);
+    if (r === player) {
+      if (r.turbo > oldT + 1) { sfxCrunch(); flash('Garlic! Turbo toots 7 s'); }
+      if (r.chili > oldC + 1) { sfxPickup(); flash('Chili! Fire farts for 4 s'); }
+      const nowI = r.item ? r.item.type + r.item.n : ''; if (nowI !== oldI && r.item && (r.item.type === 'stink' || r.item.n === 3)) { sfxPickup(); flash(r.item.type === 'beans' ? 'Beans! 3 super blasts · press E' : 'Stink bomb! Press E to drop it'); }
+      if (oldI.startsWith('beans') && (!r.item || r.item.n < +oldI.slice(5))) { sfxBean(); shake = Math.max(shake, 0.6); boostFx = 1.3; }
+    }
+    if (a[17] && !r.finished) { r.finished = true; r.ftime = a[18]; if (r === player) onPlayerFinish(); } else if (!a[17]) r.finished = false;
+  });
+  for (let k = 0; k < garlics.length; k++) { const on = d.g[k] === '1'; if (garlics[k].active !== on) { garlics[k].active = on; garlics[k].mesh.visible = on; garlics[k].t = 99; } }
+  d.lg.forEach((a, k) => { const l = logs[k]; if (!l) return; l.x = a[0]; l.z = a[1]; l.yaw = a[2]; l.vx = a[3]; l.vz = a[4]; locate(l.x, l.z, l.L.i, l.L); });
+  d.ob.forEach((v, k) => { const o = OBS[k]; if (!o) return; if (o.type === 'sweeper' || o.type === 'wheel') o.ang += wrapA(v - o.ang) * 0.5; else if (o.type === 'bumpers') v.forEach((b, j) => { const B = o.list[j]; B.x += (b[0] - B.x) * 0.5; B.z += (b[1] - B.z) * 0.5; }); });
+  if (stinks.length !== d.sk.length) { stinks.length = 0; d.sk.forEach(a => stinks.push({ x: a[0], z: a[1], R: a[2], t: a[3], t0: simT - (9 - a[3]), owner: racers[a[4]], L: locate(a[0], a[1], player.L.i, {}), acc: 0 })); }
+  else d.sk.forEach((a, k) => { const c = stinks[k]; c.x = a[0]; c.z = a[1]; c.t = a[3]; });
+}
+function netTick(dt) {
+  if (!NET.on) return;
+  if (NET.host && NET.conns.length) { NET.snapAcc += dt; if (NET.snapAcc >= 1 / 20) { NET.snapAcc = 0; const m = snapshot(); hostSend(m); } }
+  if (NET.guest && NET.conn && NET.conn.open && state !== 'title') { NET.inAcc += dt; if (NET.inAcc >= 1 / 30) { NET.inAcc = 0; NET.conn.send({ t: 'i', s: player.steer, f: player.fart, u: NET.itemLatch }); NET.itemLatch = false; } }
+}
+$('hostBtn').onclick = () => { initAudio(); hostRoom(); };
+$('joinBtn').onclick = () => { initAudio(); joinRoom(); };
+$('codeIn').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') { initAudio(); joinRoom(); } });
+$('nameIn').addEventListener('keydown', e => e.stopPropagation());
+$('copyBtn').onclick = () => { const url = location.origin + location.pathname + '?room=' + NET.code; (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => { $('copyBtn').textContent = 'Link copied!'; setTimeout(() => $('copyBtn').textContent = 'Copy invite link', 1800); }, () => prompt('Send this link to your friends', url)); };
+$('leaveBtn').onclick = () => leaveRoom('');
+$('goBtn').onclick = () => { $('lobby').hidden = true; startRace(); hostSend({ t: 'start' }); };
+
 
 // ---------------------------------------------------------------- camera
 const camDir = V3(0, 0, -1), camLook = V3(), camPos = V3(); let camInit = false, orbit = 0;
@@ -1417,15 +1620,17 @@ function frame(now) {
     const steerP = ((keys.KeyA || keys.ArrowLeft || touch.L) ? 1 : 0) - ((keys.KeyD || keys.ArrowRight || touch.R) ? 1 : 0);
     player.steer = live ? steerP : 0; player.fart = !!(keys.Space || keys.KeyW || keys.ArrowUp || touch.F);
     if (state === 'race' && player.fart && raceT > 4) $('hint').style.opacity = 0;
-    for (const r of racers) if (!r.player) { if (live) aiThink(r); else { r.steer = 0; r.fart = false; } }
+    if (NET.guest && player.useItem) NET.itemLatch = true;
+    for (const r of racers) if (!r.player) { if (r.remote) { const go = live && !r.finished; r.steer = go ? r.netIn.s : 0; r.fart = go && r.netIn.f; if (r.netIn.u) { r.netIn.u = false; if (go) r.useItem = true; } } else if (NET.guest) { } else if (live) aiThink(r); else { r.steer = 0; r.fart = false; } }
     if (player.finished) { player.steer = 0; player.fart = false; }
     acc += dt; let n = 0;
-    while (acc >= FIXED && n < 8) { simT += FIXED; for (const r of racers) stepRacer(r, FIXED, live); collidePairs(); stepLogs(FIXED); stepObstacles(FIXED); stepStinks(FIXED); acc -= FIXED; n++; }
+    while (acc >= FIXED && n < 8) { simT += FIXED; for (const r of racers) stepRacer(r, FIXED, live); collidePairs(); if (!NET.guest) stepLogs(FIXED); stepObstacles(FIXED); stepStinks(FIXED); acc -= FIXED; n++; }
     if (n === 8) acc = 0;
     waterUniforms.uTime.value = simT;
     updateVisuals(dt);
     if (state === 'finished') renderResults();
   }
+  netTick(dt);
   updateCamera(dt); updateHUD(dt); updateTags(); updateAudio();
   renderer.render(scene, camera);
 }
