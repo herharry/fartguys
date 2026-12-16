@@ -44,7 +44,7 @@
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}
 }
 </script>
-<meta name="claude:search" content="Fartguys is a cartoon 3D river racing game played in the browser. You cling to an inner tube and propel it by farting, shuffling around the tube to aim each green blast, while racing three goofy rivals through a party obstacle course of spinning sweeper arms, bouncy bumpers, swinging punch bags, log rollers and a paddle wheel. A heat gauge rewards feathering your farts in the hot zone, and overdoing it cramps you. Powerups: garlic turbo, chili fire farts, bean super blasts and stink bombs. Toon-shaded characters with straining faces, physics-based water and a sticker-style HUD.">
+<meta name="claude:search" content="Fartguys is a cartoon 3D river racing game played in the browser. You cling to an inner tube and propel it by farting, shuffling around the tube to aim each green blast, while racing three goofy rivals through a party obstacle course of spinning sweeper arms, bouncy bumpers, swinging punch bags, log rollers and a paddle wheel. Powerups: garlic turbo, chili fire farts, bean super blasts and stink bombs. Toon-shaded characters with straining faces, physics-based water and a sticker-style HUD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
@@ -173,11 +173,11 @@ tr.me td{background:#e9f8c4}
   <div id="gasBox" class="panel">
     <div class="row"><span class="lab">Gas</span><span id="turbo">Garlic 7s</span><span class="num" id="gasPct">100%</span></div>
     <div class="bar"><i id="gasBar"></i></div>
-    <div class="row" style="margin:10px 0 6px"><span class="lab">Heat</span><span id="hotTag">HOT STREAK</span><span id="itemTag"></span></div>
-    <div class="bar heat"><b class="zone"></b><i id="heatBar"></i></div>
+    <div class="row" style="margin:10px 0 6px"><span id="hotTag" style="display:none">HOT STREAK</span><span id="itemTag"></span></div>
+    <div class="bar heat" style="display:none"><b class="zone"></b><i id="heatBar"></i></div>
   </div>
   <div id="spd" class="panel"><div class="num" id="kmh">0<small>km/h</small></div><div class="lab" id="flow">Current 7 km/h</div></div>
-  <div id="hint" class="panel"><b>A</b> / <b>D</b> shuffle around the tube to aim &nbsp;·&nbsp; <b>Space</b> fart, keep heat in the green &nbsp;·&nbsp; <b>E</b> item &nbsp;·&nbsp; <b>C</b> camera</div>
+  <div id="hint" class="panel"><b>A</b> / <b>D</b> shuffle around the tube to aim &nbsp;·&nbsp; <b>Space</b> hold to fart &nbsp;·&nbsp; <b>E</b> item &nbsp;·&nbsp; <b>C</b> camera</div>
 </div>
 <div id="touch"><div class="lp"><div class="pad" id="tL">Aim ◀</div><div class="pad" id="tR">▶ Aim</div></div><div class="rp"><div class="pad" id="tItem">Item</div><div class="pad" id="tFart">Fart</div></div></div>
 
@@ -188,9 +188,9 @@ tr.me td{background:#e9f8c4}
     <p class="lede">Four idiots. One river. 770 metres. Nobody brought a paddle, so you'll have to propel your inner tube the old-fashioned way. Shuffle around the tube to aim, then let it rip.</p>
     <div class="keys">
       <span><kbd>A</kbd><kbd>D</kbd> or <kbd>◀</kbd><kbd>▶</kbd></span><span>Shuffle around the tube. Each blast shoves the tube away from your butt.</span>
-      <span><kbd>Space</kbd> or <kbd>W</kbd></span><span>Fart. Holding builds heat: keep it in the green zone for a hot streak (+45% push). Max it out and you cramp for 2 s.</span>
+      <span><kbd>Space</kbd> or <kbd>W</kbd></span><span>Fart. Hold it as long as you like.</span>
       <span>Garlic</span><span>Gas refill and 7 s of turbo toots.</span>
-      <span>Chili</span><span>4 s of fire farts. No overheating, but the steering goes wild.</span>
+      <span>Chili</span><span>4 s of fire farts. The steering goes wild.</span>
       <span>Beans <kbd>E</kbd></span><span>3 instant super blasts, fire them when you like.</span>
       <span>Stink bomb <kbd>E</kbd></span><span>Drop a cloud behind you. Rivals inside cough and slow down.</span>
       <span><kbd>C</kbd> <kbd>M</kbd> <kbd>Esc</kbd></span><span>Camera (try the face cam), mute, pause</span>
@@ -201,7 +201,7 @@ tr.me td{background:#e9f8c4}
   <h2>What is Fartguys?</h2>
   <p>Fartguys is a silly 3D river racing party game you play right in your browser. You cling to an inner tube and power it the only way you can: by farting. Shuffle around the tube to aim your blasts and steer down the river.</p>
   <p>Race up to 4 players. Invite friends online with a 4-letter room code, or take on AI bots. Dodge spinning sweeper arms, bouncy bumpers, swinging punch bags under bridges, log rollers, a giant paddle wheel, rapids and whirlpools.</p>
-  <p>It's a fart game with real skill: keep your heat gauge in the hot zone for the best push, but overdo it and you cramp up. It's free, with no download and no sign-up, on desktop and phones.</p>
+  <p>It's a fart game with real skill: aim every blast around the tube to dodge the obstacles. It's free, with no download and no sign-up, on desktop and phones.</p>
   <h3>How to play</h3>
   <ul>
     <li>Fart to push your tube forward. Feather your blasts to stay in the hot zone.</li>
@@ -1097,7 +1097,7 @@ function aiThink(r) {
   if (r.aiMode === 'rest' && (r.gas > r.sp.reserve || r.turbo > 0)) r.aiMode = 'go';
   r.fart = r.stuck > 0 ? r.gas > 1 && Math.abs(e) < 1.6 : r.aiMode === 'go' && Math.abs(e) < 0.7;
   // heat: let off near the cap and wait to cool into the hot zone; the cap is re-rolled so they sometimes misjudge and cramp
-  if (r.chili <= 0) { if (!r.coolOff && r.heat > r.hotCap - (r.wasWant ? 0 : KICK_HEAT + 4)) { r.coolOff = true; } if (r.coolOff && r.heat < 66 && r.cramp <= 0) { r.coolOff = false; r.hotCap = rnd() < 0.03 ? 120 : 80 + rnd() * 12 + (r.sp.skill - 0.97) * 60; } if (r.coolOff) r.fart = false; }
+  if (false) { if (!r.coolOff && r.heat > r.hotCap - (r.wasWant ? 0 : KICK_HEAT + 4)) { r.coolOff = true; } if (r.coolOff && r.heat < 66 && r.cramp <= 0) { r.coolOff = false; r.hotCap = rnd() < 0.03 ? 120 : 80 + rnd() * 12 + (r.sp.skill - 0.97) * 60; } if (r.coolOff) r.fart = false; }
   if (r.item && simT - r.itemT > 1.2) {
     if (r.item.type === 'beans' && Math.abs(e) < 0.3 && !OBS.some(o => o.s > s && o.s < s + 14) && rnd() < 0.02) r.useItem = true;
     if (r.item.type === 'stink' && racers.some(o => o !== r && o.L.s < s - 3 && o.L.s > s - 14 && Math.abs(o.L.d - L.d) < 4)) r.useItem = true;
@@ -1118,13 +1118,13 @@ function stepRacer(r, dt, live) {
   const want = live && r.fart && r.gas > 0.5 && !(r.cramp > 0);
   r.fa += ((want ? 1 : 0) - r.fa) * Math.min(1, dt * (want ? 24 : 8));
   if (want && !r.wasWant && r.gas > 8 && simT - (r.kickT || -9) > 0.6) { r.kickT = simT; r.kick = 1; r.glanceT = simT; if (r.player) { shake = Math.max(shake, 0.45); boostFx = 1; sfxLaunch(); } }
-  if (want && !r.wasWant && r.chili <= 0 && r.cramp <= 0) r.heat += KICK_HEAT;
+  
   r.wasWant = want; if (r.kick > 0) r.kick = Math.max(0, r.kick - dt * 3.5);
   // overheat: holding builds heat, letting go cools it; riding the hot zone gives a thrust bonus, maxing out cramps you
   if (r.cramp > 0) { r.cramp -= dt; r.heat = Math.max(0, r.heat - dt * 30); }
   else if (r.chili > 0) { r.chili = Math.max(0, r.chili - dt); r.heat = 80; if (r.chili === 0) r.heat = 70; }
-  else { r.heat = clamp(r.heat + (want ? HEAT_UP * r.fa : -HEAT_COOL) * dt, 0, 100); if (r.heat >= 100) onCramp(r); }
-  r.hot = r.cramp <= 0 && r.heat >= HOT_LO && r.heat <= HOT_HI && want;
+  else { r.heat = 0; }
+  r.hot = false;
   if (r.cough > 0) { r.cough -= dt; r.vx *= 1 - dt * 0.9; r.vz *= 1 - dt * 0.9; }
   if (live && !NET.guest && r.useItem && r.item && simT - r.itemT > 0.35) useItem(r);
   r.useItem = false;
@@ -1539,7 +1539,7 @@ function updateVisuals(dt) {
     poseRider(r, dt);
     r.g.updateMatrixWorld(true);
     const ahead = tB.set(r.x + (r.vx || 0.01) * 2 + at(TX, r.L.s) * 3, r.y + 0.3, r.z + r.vz * 2 + at(TZ, r.L.s) * 3); r.rig.head.lookAt(ahead);
-    { const tgt = (simT - r.glanceT < 1.1 || r.cramp > 0 || (r.fa > 0.5 && r.heat > 86)) ? 1 : 0; r.glance += (tgt - r.glance) * Math.min(1, dt * 9); if (r.glance > 0.01) { qq.copy(r.rig.head.quaternion); r.rig.head.lookAt(camera.position); r.rig.head.quaternion.slerpQuaternions(qq, r.rig.head.quaternion.clone(), r.glance); } }
+    { const tgt = (simT - r.glanceT < 1.1 || r.cramp > 0 ) ? 1 : 0; r.glance += (tgt - r.glance) * Math.min(1, dt * 9); if (r.glance > 0.01) { qq.copy(r.rig.head.quaternion); r.rig.head.lookAt(camera.position); r.rig.head.quaternion.slerpQuaternions(qq, r.rig.head.quaternion.clone(), r.glance); } }
     // bubbles + foam from farting, wake foam
     const th = r.psi + r.theta, bx = r.x + Math.sin(th) * (OUT + 0.85), bz = r.z + Math.cos(th) * (OUT + 0.85);
     if (r.fa > 0.12) {
